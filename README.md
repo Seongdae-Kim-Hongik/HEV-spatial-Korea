@@ -64,8 +64,8 @@ South Korea, 2020–2024. (Manuscript under review.)
 
 The code archived for this study is deposited in Zenodo:
 
-Kim S, Chun BC. Seongdae-Kim-Hongik/HEV-spatial-Korea: v1.0.0 — Reproducible analysis code.
-Zenodo; 2026. https://zenodo.org/records/20805738
+Kim S, Chun BC. HEV-spatial-Korea: reproducible analysis code for the Bayesian spatiotemporal
+analysis of hepatitis E in South Korea, 2020–2024. Zenodo; 2026. https://zenodo.org/records/20805738
 (all-versions DOI 10.5281/zenodo.20805737)
 
 ## License
