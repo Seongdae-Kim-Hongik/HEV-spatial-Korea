@@ -1,4 +1,4 @@
-# Waterborne and Shellfish-Associated Geographic Distribution of Hepatitis E Virus, South Korea, 2020–2024
+# Environmental determinants of hepatitis E incidence and the protective association of wastewater treatment: a nationwide Bayesian spatiotemporal analysis of South Korea, 2020–2024
 
 Reproducible analysis code for the Bayesian spatiotemporal study of hepatitis E virus (HEV)
 incidence across 223 contiguous districts of South Korea, 2020–2024.
@@ -23,10 +23,10 @@ specifications and reports the entire distribution of effect estimates, not a se
 | Path | Description |
 |------|-------------|
 | `HEV_spatial_reproducible.R` | Main script: data preparation, the M1–M6 model ladder, the selected BYM + RW1 + space–time model, global/residual Moran's I, and the 576-specification multiverse (specification-curve) analysis. |
-| `sensitivity/swine_decomposition.R` | Swine farm-count vs. head-count decomposition (specifications S1–S5; Appendix Table 4). |
-| `sensitivity/partial_year_2020.R` | Refit excluding the partial notification year 2020 (Appendix Table 7). |
+| `sensitivity/swine_decomposition.R` | Swine farm-count vs. head-count decomposition (specifications SW1–SW5; Additional file 1: Table S4). |
+| `sensitivity/partial_year_2020.R` | Refit excluding the partial notification year 2020 (Additional file 1: Table S7). |
 
-The additional sensitivity analyses described in the Appendix — the eight-graph neighborhood
+The additional sensitivity analyses described in Additional file 1 — the eight-graph neighborhood
 robustness classification, the BYM2 reparameterization, restricted spatial regression, the
 coastal-distance covariate, Moran-eigenvector spatial filtering, the count-likelihood
 comparison (Poisson / negative binomial / zero-inflated), and the multicollinearity
@@ -58,8 +58,9 @@ rate ratios are invariant.
 
 ## Citation
 
-Kim S, Chun BC. Waterborne and Shellfish-Associated Geographic Distribution of Hepatitis E
-Virus, South Korea, 2020–2024. (Manuscript under review.)
+Kim S, Chun BC. Environmental determinants of hepatitis E incidence and the protective
+association of wastewater treatment: a nationwide Bayesian spatiotemporal analysis of
+South Korea, 2020–2024. (Manuscript under review.)
 
 ## License
 
