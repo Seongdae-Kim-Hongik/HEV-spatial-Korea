@@ -23,7 +23,7 @@ specifications and reports the entire distribution of effect estimates, not a se
 | Path | Description |
 |------|-------------|
 | `HEV_spatial_reproducible.R` | Main script: data preparation, the M1–M6 model ladder, the selected BYM + RW1 + space–time model, global/residual Moran's I, and the 576-specification multiverse (specification-curve) analysis. |
-| `sensitivity/swine_decomposition.R` | Swine farm-count vs. head-count decomposition (specifications SW1–SW5; Additional file 1: Table S4). |
+| `sensitivity/swine_decomposition.R` | Swine farm-count vs. head-count decomposition (specifications SW1–SW4; Additional file 1: Table S4). |
 | `sensitivity/partial_year_2020.R` | Refit excluding the partial notification year 2020 (Additional file 1: Table S7). |
 
 The additional sensitivity analyses described in Additional file 1 — the eight-graph neighborhood
@@ -61,6 +61,12 @@ rate ratios are invariant.
 Kim S, Chun BC. Environmental determinants of hepatitis E incidence and the protective
 association of wastewater treatment: a nationwide Bayesian spatiotemporal analysis of
 South Korea, 2020–2024. (Manuscript under review.)
+
+The code archived for this study is deposited in Zenodo:
+
+Kim S, Chun BC. Seongdae-Kim-Hongik/HEV-spatial-Korea: v1.0.0 — Reproducible analysis code.
+Zenodo; 2026. https://zenodo.org/records/20805738
+(all-versions DOI 10.5281/zenodo.20805737)
 
 ## License
 
