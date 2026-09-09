@@ -23,10 +23,10 @@ specifications and reports the entire distribution of effect estimates, not a se
 | Path | Description |
 |------|-------------|
 | `HEV_spatial_reproducible.R` | Main script: data preparation, the M1–M6 model ladder, the selected BYM + RW1 + space–time model, global/residual Moran's I, and the 576-specification multiverse (specification-curve) analysis. |
-| `sensitivity/swine_decomposition.R` | Swine farm-count vs. head-count decomposition (specifications SW1–SW4; Additional file 1: Table S4). |
-| `sensitivity/partial_year_2020.R` | Refit excluding the partial notification year 2020 (Additional file 1: Table S7). |
+| `sensitivity/swine_decomposition.R` | Swine farm-count vs. head-count decomposition (specifications SW1–SW4; Supplementary Table S4). |
+| `sensitivity/partial_year_2020.R` | Refit excluding the partial notification year 2020 (Supplementary Table S7). |
 
-The additional sensitivity analyses described in Additional file 1 — the eight-graph neighborhood
+The additional sensitivity analyses described in the Supplementary Material — the eight-graph neighborhood
 robustness classification, the BYM2 reparameterization, restricted spatial regression, the
 coastal-distance covariate, Moran-eigenvector spatial filtering, the count-likelihood
 comparison (Poisson / negative binomial / zero-inflated), and the multicollinearity
